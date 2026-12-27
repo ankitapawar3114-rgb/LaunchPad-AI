@@ -3,7 +3,7 @@
 Turn any skill or idea into a live online storefront, service catalog, marketing kit, and direct UPI payment link in 60 seconds!
 
 ### 🔗 Live Prototype Link:
-👉 [Click here to try LaunchPad AI](https://launchpad-live--3rn20ezh.preview.emergentagent.com)
+👉 [Click here to try LaunchPad AI](https://launchpad-v2-1--3v1ffaz7.preview.emergentagent.com)
 
 ### ✨ Key Features:
 - **Instant Storefront Generation:** Enter 1 line about your business and get a complete website.
